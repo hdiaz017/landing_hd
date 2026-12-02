@@ -1,9 +1,9 @@
 ---
-title: 'EJEMPLO: Proyecto uno'
-summary: 'EJEMPLO: Descripción corta del primer proyecto.'
-tags: ['Astro', 'TypeScript']
-repoUrl: 'https://github.com/ejemplo/proyecto-uno'
-demoUrl: 'https://example.com/proyecto-uno'
-order: 1
-featured: true
+title: 'ITSP'
+summary: 'IT Service Portal: Plataforma interna de la compañía para gestionar solicitudes tecnológicas.'
+tags: ['CSS', 'JavaScript']
+# repoUrl: 'https://github.com/ejemplo/proyecto-uno'
+# demoUrl: 'https://example.com/proyecto-uno'
+order: 2
+featured: false
 ---

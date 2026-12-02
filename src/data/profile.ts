@@ -11,10 +11,10 @@ export interface Profile {
 
 export const profile: Profile = {
    name: 'Luis Hiram Díaz',
-   headline: 'Desarrollador de software / Arquitecto',
+   headline: 'Product Engineer | AI-Powered Applications',
    about: [
-      'Software Developer with 7+ years of experience building scalable React applications for enterprise environments, including global internal platforms at Bosch. Specialized in React, TypeScript, and modern frontend architecture, with strong experience designing reusable UI components and integrating with backend services.',
-      'EJEMPLO: Segundo párrafo sobre mi trayectoria e intereses.',
+      'Product Engineer with 6+ years of experience building scalable enterprise applications, including global internal platforms and fleet management systems at Bosch. Strong expertise in React, TypeScript, and modern frontend architecture, specializing in reusable component development, application performance optimization, and maintainable software solutions.',
+      'Experienced in collaborating with cross-functional engineering teams to deliver end-to-end product experiences. Expanding into AI engineering through hands-on development of LLM-powered applications using OpenAI and Anthropic APIs, alongside personal projects involving automation, financial applications, and full-stack product development.',
    ],
    email: 'luishiram.ds@gmail.com',
    githubUrl: 'https://github.com/hdiaz017',
