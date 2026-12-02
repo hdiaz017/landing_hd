@@ -4,3 +4,8 @@ export const sections = [
 	{ id: 'cv', label: 'CV' },
 	{ id: 'contacto', label: 'Contacto' },
 ] as const;
+
+export const projectLabels = {
+	repo: 'Repositorio',
+	demo: 'Demo',
+} as const;

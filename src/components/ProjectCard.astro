@@ -1,0 +1,72 @@
+---
+import { projectLabels } from '../data/nav';
+
+interface Props {
+	title: string;
+	summary: string;
+	tags: string[];
+	repoUrl?: string;
+	demoUrl?: string;
+}
+
+const { title, summary, tags, repoUrl, demoUrl } = Astro.props;
+---
+
+<article class="card">
+	<h3>{title}</h3>
+	<p>{summary}</p>
+	<ul class="tags">
+		{tags.map((tag) => <li>{tag}</li>)}
+	</ul>
+	{
+		(repoUrl || demoUrl) && (
+			<p class="links">
+				{repoUrl && (
+					<a href={repoUrl} target="_blank" rel="noopener noreferrer">
+						{projectLabels.repo}
+					</a>
+				)}
+				{demoUrl && (
+					<a href={demoUrl} target="_blank" rel="noopener noreferrer">
+						{projectLabels.demo}
+					</a>
+				)}
+			</p>
+		)
+	}
+</article>
+
+<style>
+	.card {
+		background: var(--color-surface);
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius);
+		padding: var(--space-3);
+	}
+	h3 {
+		margin: 0 0 var(--space-2);
+	}
+	p {
+		margin: 0 0 var(--space-2);
+	}
+	.tags {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-2);
+		margin: 0 0 var(--space-2);
+		padding: 0;
+		list-style: none;
+		font-size: var(--text-sm);
+		color: var(--color-muted);
+	}
+	.tags li {
+		border: 1px solid var(--color-border);
+		border-radius: var(--radius);
+		padding: 0 var(--space-2);
+	}
+	.links {
+		display: flex;
+		gap: var(--space-3);
+		margin: 0;
+	}
+</style>
