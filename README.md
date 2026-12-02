@@ -15,9 +15,9 @@ Sitio estático en español hecho con [Astro](https://astro.build), desplegado e
 
 ## Contenido
 
-- Perfil y CV: `src/data/profile.ts` y `src/data/cv.ts`.
+- Perfil (nombre, enlaces de contacto y ruta del PDF): `src/data/profile.ts`. Los enlaces de contacto y el botón de CV se muestran junto al nombre (`src/components/ProfileHeader.astro`). `src/data/cv.ts` se conserva pero ya no se usa en la web.
 - Proyectos: un archivo `.md` por proyecto en `src/content/projects/` (validado por schema).
-- PDF del CV: `public/cv-es.pdf`. **Se regenera a mano** cada vez que cambie `src/data/cv.ts`.
+- PDF del CV: `public/Hiram_Diaz_resume.pdf`. Es la fuente vigente del CV; se reemplaza a mano cuando cambie.
 
 ## Despliegue
 

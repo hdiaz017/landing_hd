@@ -4,6 +4,7 @@
 > **Depends on:** Ninguna
 > **Date:** 2026-12-01
 > **Objective:** Construir y publicar en Netlify un sitio estático en español, de una sola página, que muestre quién soy, mis proyectos y mi CV (con PDF descargable) y se pueda compartir con una URL pública.
+> **Nota:** el SPEC 02 reemplaza las secciones `#cv` y `#contacto` de este spec: los enlaces de contacto y el botón de CV pasan a mostrarse junto al nombre y las dos secciones se eliminan.
 
 ---
 
@@ -17,7 +18,7 @@ El repo es el starter básico de Astro sin contenido propio. Este spec define el
 
 **Dentro:**
 
-- Una única página `/` en español con cuatro secciones ancladas: Sobre mí (`#sobre-mi`), Proyectos (`#proyectos`), CV (`#cv`) y Contacto (`#contacto`).
+- Una única página `/` en español con cuatro secciones ancladas: Sobre mí (`#sobre-mi`), Proyectos (`#proyectos`), CV (`#cv`) y Contacto (`#contacto`). _(CV y Contacto reemplazadas por el SPEC 02.)_
 - Proyectos gestionados con una content collection de Astro (`src/content/projects/*.md`) validada con schema.
 - Sección CV renderizada en la web (experiencia, educación, habilidades) más botón de descarga de un PDF servido desde `public/`.
 - Contacto solo mediante enlaces: email (`mailto:`), GitHub y LinkedIn.
