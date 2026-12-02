@@ -1,0 +1,17 @@
+---
+import { profile } from '../data/profile';
+import { sections } from '../data/nav';
+
+const title = sections.find((s) => s.id === 'sobre-mi')!.label;
+---
+
+<h2>{title}</h2>
+<p class="headline">{profile.headline}</p>
+{profile.about.map((paragraph) => <p>{paragraph}</p>)}
+
+<style>
+	.headline {
+		color: var(--color-muted);
+		font-size: var(--text-lg);
+	}
+</style>
