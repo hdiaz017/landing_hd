@@ -3,12 +3,12 @@ import About from '../components/About.astro';
 import Projects from '../components/Projects.astro';
 import CV from '../components/CV.astro';
 import Contact from '../components/Contact.astro';
-import { profile } from '../data/profile';
+import ProfileHeader from '../components/ProfileHeader.astro';
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout title="Portafolio" description="Sitio personal: sobre mí, proyectos y CV.">
-	<h1>{profile.name}</h1>
+	<ProfileHeader />
 	<section id="sobre-mi">
 		<About />
 	</section>
