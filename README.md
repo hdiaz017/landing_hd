@@ -1,46 +1,24 @@
-# Astro Starter Kit: Basics
+# Sitio personal (portafolio y CV)
 
-```sh
-pnpm create astro@latest -- --template basics
-```
+Sitio estático en español hecho con [Astro](https://astro.build), desplegado en Netlify.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+**URL pública:** _pendiente: se anota aquí tras el primer deploy en Netlify_
 
-## 🚀 Project Structure
+## Comandos
 
-Inside of your Astro project, you'll see the following folders and files:
+| Comando        | Acción                          |
+| :------------- | :------------------------------ |
+| `pnpm install` | Instala dependencias            |
+| `pnpm dev`     | Servidor de desarrollo          |
+| `pnpm build`   | Compila el sitio en `./dist/`   |
+| `pnpm preview` | Sirve el build localmente       |
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+## Contenido
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+- Perfil y CV: `src/data/profile.ts` y `src/data/cv.ts`.
+- Proyectos: un archivo `.md` por proyecto en `src/content/projects/` (validado por schema).
+- PDF del CV: `public/cv-es.pdf`. **Se regenera a mano** cada vez que cambie `src/data/cv.ts`.
 
-## 🧞 Commands
+## Despliegue
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Netlify usa `netlify.toml` (`pnpm build`, publica `dist`, Node 22.23.4). Un push a la rama de producción dispara un nuevo deploy.
