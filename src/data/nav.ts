@@ -9,3 +9,10 @@ export const projectLabels = {
 	repo: 'Repositorio',
 	demo: 'Demo',
 } as const;
+
+export const cvLabels = {
+	experience: 'Experiencia',
+	education: 'Educación',
+	skills: 'Habilidades',
+	download: 'Descargar CV (PDF)',
+} as const;
