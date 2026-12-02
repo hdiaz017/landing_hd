@@ -107,8 +107,7 @@ main {
 	overflow-wrap: anywhere;
 }
 
-main > section,
-main > h1 {
+main > section {
 	scroll-margin-top: var(--space-6);
 }
 
