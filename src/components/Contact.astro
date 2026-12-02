@@ -1,0 +1,30 @@
+---
+import { profile } from '../data/profile';
+import { sections, contactLabels } from '../data/nav';
+
+const title = sections.find((s) => s.id === 'contacto')!.label;
+---
+
+<h2>{title}</h2>
+<ul>
+	<li><a href={`mailto:${profile.email}`}>{contactLabels.email}</a></li>
+	<li>
+		<a href={profile.githubUrl} target="_blank" rel="noopener noreferrer">{contactLabels.github}</a>
+	</li>
+	<li>
+		<a href={profile.linkedinUrl} target="_blank" rel="noopener noreferrer">
+			{contactLabels.linkedin}
+		</a>
+	</li>
+</ul>
+
+<style>
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--space-2) var(--space-4);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+</style>

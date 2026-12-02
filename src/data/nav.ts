@@ -16,3 +16,9 @@ export const cvLabels = {
 	skills: 'Habilidades',
 	download: 'Descargar CV (PDF)',
 } as const;
+
+export const contactLabels = {
+	email: 'Email',
+	github: 'GitHub',
+	linkedin: 'LinkedIn',
+} as const;
